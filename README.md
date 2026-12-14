@@ -52,7 +52,7 @@ Cada producto tiene su caso, con las decisiones, el porqué y qué no cuento por
 - **🌐 [Portfolio](https://www.matiasaguero.dev/)** · _open source_: casos de estudio, sala de decisiones, chatbot IA, command palette y ES/EN. `Next.js 15` · `Tailwind` · `Framer Motion`
 
 <p align="center">
-  <a href="https://www.misuper.ar/"><img width="100%" src="./profile/misuper-es.svg?v=3" alt="MiSUPER: sistema de gestión para comercios de barrio, con facturación ARCA, ventas sin internet y app de celular" /></a>
+  <a href="https://www.misuper.ar/"><img width="100%" src="./profile/misuper-es.svg?v=4" alt="MiSUPER: sistema de gestión para comercios de barrio, con facturación ARCA, ventas sin internet y app de celular" /></a>
 </p>
 
 ---
@@ -126,7 +126,7 @@ Each product has its own case, with the decisions, the reasoning and what I leav
 - **🌐 [Portfolio](https://www.matiasaguero.dev/)** · _open source_: case studies, decision room, AI chatbot, command palette and ES/EN. `Next.js 15` · `Tailwind` · `Framer Motion`
 
 <p align="center">
-  <a href="https://www.misuper.ar/"><img width="100%" src="./profile/misuper-en.svg?v=3" alt="MiSUPER: management system for neighborhood shops, with ARCA e-invoicing, offline sales and a mobile app" /></a>
+  <a href="https://www.misuper.ar/"><img width="100%" src="./profile/misuper-en.svg?v=4" alt="MiSUPER: management system for neighborhood shops, with ARCA e-invoicing, offline sales and a mobile app" /></a>
 </p>
 
 </details>
