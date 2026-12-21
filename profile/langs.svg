@@ -11,33 +11,33 @@ text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif;}
 <text x="25" y="35" fill="#f97316" font-size="18" font-weight="600">Most Used Languages</text>
 <clipPath id="bar"><rect x="25" y="55" width="300" height="8" rx="4"/></clipPath>
 <g class="bar" clip-path="url(#bar)">
-<rect x="25.00" y="55" width="252.06" height="8" fill="#3178c6"/>
-<rect x="276.56" y="55" width="21.20" height="8" fill="#e34c26"/>
-<rect x="297.26" y="55" width="20.85" height="8" fill="#336790"/>
-<rect x="317.61" y="55" width="4.54" height="8" fill="#f1e05a"/>
-<rect x="321.65" y="55" width="2.79" height="8" fill="#663399"/>
-<rect x="323.94" y="55" width="1.32" height="8" fill="#3572A5"/>
+<rect x="25.00" y="55" width="252.31" height="8" fill="#3178c6"/>
+<rect x="276.81" y="55" width="21.08" height="8" fill="#e34c26"/>
+<rect x="297.39" y="55" width="20.73" height="8" fill="#336790"/>
+<rect x="317.62" y="55" width="4.51" height="8" fill="#f1e05a"/>
+<rect x="321.64" y="55" width="2.81" height="8" fill="#663399"/>
+<rect x="323.94" y="55" width="1.31" height="8" fill="#3572A5"/>
 <rect x="324.76" y="55" width="0.24" height="8" fill="#3f3f46"/>
 </g>
 <g class="n" style="animation-delay:0.40s">
 <circle cx="30" cy="91" r="5" fill="#3178c6"/>
-<text x="41" y="95" fill="#c9c9d3" font-size="12">TypeScript 83.85%</text>
+<text x="41" y="95" fill="#c9c9d3" font-size="12">TypeScript 83.94%</text>
 </g>
 <g class="n" style="animation-delay:0.48s">
 <circle cx="190" cy="91" r="5" fill="#e34c26"/>
-<text x="201" y="95" fill="#c9c9d3" font-size="12">HTML 6.90%</text>
+<text x="201" y="95" fill="#c9c9d3" font-size="12">HTML 6.86%</text>
 </g>
 <g class="n" style="animation-delay:0.56s">
 <circle cx="30" cy="121" r="5" fill="#336790"/>
-<text x="41" y="125" fill="#c9c9d3" font-size="12">PLpgSQL 6.78%</text>
+<text x="41" y="125" fill="#c9c9d3" font-size="12">PLpgSQL 6.74%</text>
 </g>
 <g class="n" style="animation-delay:0.64s">
 <circle cx="190" cy="121" r="5" fill="#f1e05a"/>
-<text x="201" y="125" fill="#c9c9d3" font-size="12">JavaScript 1.35%</text>
+<text x="201" y="125" fill="#c9c9d3" font-size="12">JavaScript 1.34%</text>
 </g>
 <g class="n" style="animation-delay:0.72s">
 <circle cx="30" cy="151" r="5" fill="#663399"/>
-<text x="41" y="155" fill="#c9c9d3" font-size="12">CSS 0.76%</text>
+<text x="41" y="155" fill="#c9c9d3" font-size="12">CSS 0.77%</text>
 </g>
 <g class="n" style="animation-delay:0.80s">
 <circle cx="190" cy="151" r="5" fill="#3572A5"/>
