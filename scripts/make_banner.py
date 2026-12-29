@@ -12,18 +12,18 @@ FONT = "Inter, 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif"
 MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace"
 
 NAME_TEXT = "Matías Agüero Ventrice"
-ROLE = "Head of Product &amp; Operations · Grupo Propital"
+ROLE = "Desarrollador Full-Stack y Product Manager"
 LOCATION = "San Juan, Argentina · Remoto"
 CHIPS = ["Next.js", "React", "TypeScript", "Supabase", "Python", "Claude API"]
 
 TERM_X, TERM_Y, TERM_W, TERM_H = 930, 60, 310, 200
 TERMINAL = [
     ("cmd", "whoami"),
-    ("out", "matías — product &amp; ops builder"),
+    ("out", "matías — full-stack + producto"),
     ("cmd", "ls proyectos/"),
     ("hi", "misuper/  made-in-3d/  portfolio/"),
     ("cmd", "cat foco.txt"),
-    ("out", "producto · operaciones · IA aplicada"),
+    ("out", "software · producto · IA aplicada"),
 ]
 
 
@@ -31,7 +31,7 @@ def render():
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" '
         f'width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
-        'aria-label="Matías Agüero Ventrice — Head of Product &amp; Operations · Grupo Propital">',
+        'aria-label="Matías Agüero Ventrice — Desarrollador Full-Stack y Product Manager">',
         "<style>",
         f"text{{font-family:{FONT};}}",
         f".mono{{font-family:{MONO};white-space:pre;}}",
