@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./assets/banner.svg?v=3" alt="Matías Agüero Ventrice, Head of Product & Operations" width="100%">
+  <img src="./assets/banner.svg?v=4" alt="Matías Agüero Ventrice, Desarrollador Full-Stack y Product Manager" width="100%">
 </p>
 
 <p align="center">
   <a href="https://www.matiasaguero.dev/"><img src="https://img.shields.io/badge/Portfolio-matiasaguero.dev-ea580c?style=flat-square&labelColor=0a0a0a&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/matias-valent%C3%ADn-aguero-ventrice"><img src="https://img.shields.io/badge/LinkedIn-Escribime-f97316?style=flat-square&labelColor=0a0a0a&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/matias-aguero-ventrice"><img src="https://img.shields.io/badge/LinkedIn-Escribime-f97316?style=flat-square&labelColor=0a0a0a&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 <p align="center">
@@ -17,20 +17,19 @@
 
 <img align="right" width="300" src="./profile/portrait.svg" alt="Retrato ASCII de Matías" />
 
-Head of Product & Operations en **Grupo Propital**, desde **San Juan, Argentina**. Empecé como developer construyendo sistemas reales con IA; hoy lidero producto y operaciones de cuatro productos del grupo, combinando estrategia, arquitectura y ejecución técnica.
+**Desarrollador Full-Stack y Product Manager**, desde **San Juan, Argentina**. Hago sistemas web y apps, de la idea a que la gente los use.
 
-Soy responsable del CRM que opera **TuMatch/Orkezto** (en producción) y de las integraciones que conectan el ecosistema con **Numinap**. En paralelo dirijo **Made In 3D**, mi emprendimiento de manufactura aditiva.
+Por mi cuenta construyo **[MiSUPER](https://www.misuper.ar/)**, un sistema de gestión y punto de venta para comercios de barrio. En **Grupo Propital** soy Head of Product & Operations: responsable del CRM que opera **TuMatch/Orkezto**, desarrollador de **Orvyt** y de las integraciones que conectan los productos con **Numinap**.
 
 **💼 Qué hago**
-- Producto y operaciones de TuMatch/Orkezto, Numinap, Propital, Propirent y Orvyt
-- Arquitectura, integraciones y decisiones técnicas
-- Coordinación ejecutiva y financiera en proptech
+- Desarrollo full-stack: web, apps, bases de datos, pagos e integraciones
+- Asistentes y automatizaciones con IA
+- Producto: qué construir, en qué orden y por qué
 
 🛠️ Stack: Next.js · TypeScript · Supabase · PostgreSQL · Python<br>
-🔗 [Portfolio](https://www.matiasaguero.dev/) · [LinkedIn](https://linkedin.com/in/matias-valent%C3%ADn-aguero-ventrice)<br>
+🔗 [Portfolio](https://www.matiasaguero.dev/) · [LinkedIn](https://www.linkedin.com/in/matias-aguero-ventrice)<br>
 🎓 Técnico Electrónico · Tecnicatura en Programación, UNSJ _(parcial)_<br>
-🗣️ Español nativo · English B1<br>
-🟢 Disponible para conversar sobre producto, tecnología y operaciones
+🗣️ Español nativo · English B1
 
 ---
 
@@ -43,6 +42,10 @@ Cada producto tiene su caso, con las decisiones, el porqué y qué no cuento por
 ### 🚀 Software que construyo
 
 <p align="center">
+  <a href="https://www.misuper.ar/"><img width="100%" src="./profile/misuper-es.svg?v=4" alt="MiSUPER: sistema de gestión para comercios de barrio, con facturación ARCA, ventas sin internet y app de celular" /></a>
+</p>
+
+<p align="center">
   <img width="100%" src="./profile/ecosystem-es.svg?v=9" alt="Ecosistema Grupo Propital" />
 </p>
 
@@ -50,10 +53,6 @@ Cada producto tiene su caso, con las decisiones, el porqué y qué no cuento por
 - **🏘️ Orvyt** · _en producción_: integración de pagos (MercadoPago), mensajería (Twilio WhatsApp/SMS), módulo de postventa y dark mode. `Next.js` · `Supabase` · `MercadoPago`
 - **🌐 [TuMatch Web](https://www.tumatchinmobiliario.com/)** · _público_: sitio institucional de la proptech. `Next.js` · `TypeScript`
 - **🌐 [Portfolio](https://www.matiasaguero.dev/)** · _open source_: casos de estudio, sala de decisiones, chatbot IA, command palette y ES/EN. `Next.js 15` · `Tailwind` · `Framer Motion`
-
-<p align="center">
-  <a href="https://www.misuper.ar/"><img width="100%" src="./profile/misuper-es.svg?v=4" alt="MiSUPER: sistema de gestión para comercios de barrio, con facturación ARCA, ventas sin internet y app de celular" /></a>
-</p>
 
 ---
 
@@ -95,26 +94,29 @@ Cada producto tiene su caso, con las decisiones, el porqué y qué no cuento por
 
 <img align="right" width="300" src="./profile/portrait.svg" alt="ASCII portrait of Matías" />
 
-Head of Product & Operations at **Grupo Propital**, based in **San Juan, Argentina**. I started out as a developer building real systems with AI; today I lead product and operations across four of the group's products, combining strategy, architecture, and hands-on execution.
+**Full-Stack Developer and Product Manager**, based in **San Juan, Argentina**. I build web systems and apps, from the idea to people using them.
 
-I'm responsible for the CRM that runs **TuMatch/Orkezto** (in production) and the integrations that connect the ecosystem to **Numinap**. In parallel I run **Made In 3D**, my additive-manufacturing venture.
+On my own I build **[MiSUPER](https://www.misuper.ar/)**, a management and point-of-sale system for neighborhood shops. At **Grupo Propital** I am Head of Product & Operations: responsible for the CRM that runs **TuMatch/Orkezto**, developer of **Orvyt** and of the integrations that connect the products to **Numinap**.
 
 **💼 What I do**
-- Product & operations for TuMatch/Orkezto, Numinap, Propital, Propirent and Orvyt
-- Architecture, integrations, and technical decisions
-- Executive and financial coordination in proptech
+- Full-stack development: web, apps, databases, payments and integrations
+- AI assistants and automations
+- Product: what to build, in what order and why
 
 🛠️ Stack: Next.js · TypeScript · Supabase · PostgreSQL · Python<br>
-🔗 [Portfolio](https://www.matiasaguero.dev/) · [LinkedIn](https://linkedin.com/in/matias-valent%C3%ADn-aguero-ventrice)<br>
+🔗 [Portfolio](https://www.matiasaguero.dev/) · [LinkedIn](https://www.linkedin.com/in/matias-aguero-ventrice)<br>
 🎓 Electronics Technician · Programming degree, UNSJ _(partial)_<br>
-🗣️ Spanish (native) · English (B1)<br>
-🟢 Open to conversations about product, technology, and operations
+🗣️ Spanish (native) · English (B1)
 
 ### 📚 Case studies
 
 Each product has its own case, with the decisions, the reasoning and what I leave out for confidentiality: [MiSUPER](https://www.matiasaguero.dev/proyectos/misuper) · [CRM TuMatch](https://www.matiasaguero.dev/proyectos/crm-tumatch) · [Numinap](https://www.matiasaguero.dev/proyectos/numinap) · [Orvyt](https://www.matiasaguero.dev/proyectos/orvyt) · [Propital Codebase](https://www.matiasaguero.dev/proyectos/propital)
 
 ### 🚀 Software I build
+
+<p align="center">
+  <a href="https://www.misuper.ar/"><img width="100%" src="./profile/misuper-en.svg?v=4" alt="MiSUPER: management system for neighborhood shops, with ARCA e-invoicing, offline sales and a mobile app" /></a>
+</p>
 
 <p align="center">
   <img width="100%" src="./profile/ecosystem-en.svg?v=9" alt="Grupo Propital ecosystem" />
@@ -124,10 +126,6 @@ Each product has its own case, with the decisions, the reasoning and what I leav
 - **🏘️ Orvyt** · _in production_: payment integration (MercadoPago), messaging (Twilio WhatsApp/SMS), an after-sales module and dark mode. `Next.js` · `Supabase` · `MercadoPago`
 - **🌐 [TuMatch Web](https://www.tumatchinmobiliario.com/)** · _public_: institutional website for the proptech. `Next.js` · `TypeScript`
 - **🌐 [Portfolio](https://www.matiasaguero.dev/)** · _open source_: case studies, decision room, AI chatbot, command palette and ES/EN. `Next.js 15` · `Tailwind` · `Framer Motion`
-
-<p align="center">
-  <a href="https://www.misuper.ar/"><img width="100%" src="./profile/misuper-en.svg?v=4" alt="MiSUPER: management system for neighborhood shops, with ARCA e-invoicing, offline sales and a mobile app" /></a>
-</p>
 
 </details>
 
