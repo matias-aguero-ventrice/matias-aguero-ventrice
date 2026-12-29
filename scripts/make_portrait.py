@@ -36,6 +36,11 @@ def prep(path, head_frac):
     rgba = np.array(rgba)
     alpha = rgba[:, :, 3].astype(np.float32) / 255
 
+    # keep only the subject: drop loose background specks left by the segmentation
+    _, labels, stats, _ = cv2.connectedComponentsWithStats((alpha > 0.5).astype(np.uint8), connectivity=4)
+    main = 1 + stats[1:, cv2.CC_STAT_AREA].argmax()
+    alpha[labels != main] = 0
+
     ys, _ = np.where(alpha > 0.5)
     y0 = ys.min()
     y1 = int(y0 + (ys.max() - y0) * head_frac)
