@@ -15,7 +15,7 @@
 
 ### 👋 Sobre mí
 
-<img align="right" width="300" src="./profile/portrait.svg" alt="Retrato ASCII de Matías" />
+<img align="right" width="300" src="./profile/portrait.svg?v=2" alt="Retrato ASCII de Matías" />
 
 **Desarrollador Full-Stack y Product Manager**, desde **San Juan, Argentina**. Hago sistemas web y apps, de la idea a que la gente los use.
 
@@ -92,7 +92,7 @@ Cada producto tiene su caso, con las decisiones, el porqué y qué no cuento por
 
 ### 👋 About me
 
-<img align="right" width="300" src="./profile/portrait.svg" alt="ASCII portrait of Matías" />
+<img align="right" width="300" src="./profile/portrait.svg?v=2" alt="ASCII portrait of Matías" />
 
 **Full-Stack Developer and Product Manager**, based in **San Juan, Argentina**. I build web systems and apps, from the idea to people using them.
 
